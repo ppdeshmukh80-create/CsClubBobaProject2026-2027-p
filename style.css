@@ -1,0 +1,102 @@
+html, body {
+  margin: 0;
+  min-height: 200vh;
+  overflow-x: hidden;
+  overscroll-behavior: none;
+}
+
+
+body {
+    background: linear-gradient(to bottom, rgb(255, 230, 185), rgb(163, 128, 71) ,rgb(112, 83, 28)); 
+    font-family: "Arial", "Helvetica", sans-serif;
+    color: #333333;
+    margin: 0;
+}
+
+h1 {
+    font-family: " Haettenschweiler", 'Segoe UI', sans-serif;
+    color: #5b4230;
+    font-size: 20px;
+
+     
+}
+
+h2, h3 {
+    font-family: "Trebuchet MS", Arial, sans-serif;
+    
+}
+
+p1 {
+    font-size: 16px;
+    line-height: 1.6;
+    
+}
+.top-box {
+            margin-top: 0; 
+            width: 100%;
+            box-sizing: border-box; 
+            border: 10px solid rgb(109, 63, 45);
+            padding: 20px;
+            text-align: left;
+            margin-bottom: 20px;
+            background-color: rgb(255, 232, 201);
+            
+        }
+
+        .box {
+           
+
+            aspect-ratio: 1 / 1; 
+            padding: 10px;       
+            max-width: 300px; 
+            border: 2px solid black;
+             border-radius: 50%;
+            text-align: left; 
+            background:  radial-gradient( rgb(0, 0, 0), rgb(28, 28, 28) ,rgb(46, 46, 46));
+            float: left; 
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+        .tab {
+            display: inline-block;
+            margin-left: 350px;
+         }
+        .Postion-bottomleft{
+            position: absolute;
+            bottom: -660px;
+            left: 20px;
+
+        }
+
+        .linksA{
+        a:link {
+            color: #5b4230;
+         }
+
+         a:visited {
+            color: #a84803;
+          }
+
+        a:hover {
+            color: #825f46;
+         }
+
+        a:active {
+            color: #ae6e40;
+         }
+        }
+
+        .linksB a {
+        
+            color: transparent;
+            transition: color 0.3s ease;
+        }
+
+        .linksB a:hover {
+            transition: color 0.3s ease;
+            color: #825f46; /* Optional: reveals the secret message when hovered */
+        }
+
